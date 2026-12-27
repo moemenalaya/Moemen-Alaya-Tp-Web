@@ -3,33 +3,92 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mes Projets Web</title>
+    <title>Moemen Alaya | Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
     <header>
-        <h1>Mes Projets Web</h1>
-        <p>Nom et prénom : Moemen Alaya</p>
-        <p>Filière : 2eme Bis</p>
+        <nav class="navbar">
+            <h2>Moemen<span>.</span></h2>
+            <a href="#projects">Mes projets</a>
+        </nav>
     </header>
 
     <main>
-        <h2>Mes réalisations</h2>
+        <section class="hero">
+            <p class="welcome">BIENVENUE SUR MON PORTFOLIO</p>
+            <h1>Bonjour, je suis <span>Moemen Alaya</span></h1>
+            <h2>Étudiant en informatique</h2>
+            <p>
+                Découvrez mes cinq projets réalisés dans le cadre
+                du TP de Programmation Web 2026-2027.
+            </p>
+            <a href="#projects" class="main-button">
+                Découvrir mes projets ↓
+            </a>
+        </section>
 
-        <ul>
-            <li><a href="todo-list/index.html">To-Do List</a></li>
+        <section id="projects" class="projects">
+            <p class="section-label">MON TRAVAIL</p>
+            <h2>Mes projets</h2>
+            <p class="subtitle">
+                Voici les cinq applications que j'ai développées.
+            </p>
 
-            <li><a href="pierre-feuille-ciseaux/index.html">
-                Pierre - Feuille - Ciseaux
-            </a></li>
+            <div class="project-grid">
 
-            <li><a href="convertisseur/index.html">Convertisseur</a></li>
+                <article class="project-card">
+                    <div class="number">01</div>
+                    <h3>To-Do List</h3>
+                    <p>Une application pour organiser les tâches
+                    et suivre leur progression.</p>
+                    <a href="todo-list/index.html">Voir le projet →</a>
+                </article>
 
-            <li><a href="cv-portfolio/index.html">CV / Portfolio</a></li>
+                <article class="project-card">
+                    <div class="number">02</div>
+                    <h3>Pierre-Feuille-Ciseaux</h3>
+                    <p>Un jeu interactif contre l'ordinateur
+                    avec un système de score.</p>
+                    <a href="pierre-feuille-ciseaux/index.html">
+                        Voir le projet →
+                    </a>
+                </article>
 
-            <li><a href="restaurant/index.html">Restaurant</a></li>
-        </ul>
+                <article class="project-card">
+                    <div class="number">03</div>
+                    <h3>Convertisseur</h3>
+                    <p>Un outil pour convertir différentes
+                    unités de mesure.</p>
+                    <a href="convertisseur/index.html">Voir le projet →</a>
+                </article>
+
+                <article class="project-card">
+                    <div class="number">04</div>
+                    <h3>CV & Portfolio</h3>
+                    <p>Une présentation personnelle de mon
+                    parcours et de mes compétences.</p>
+                    <a href="cv-portfolio/index.html">Voir le projet →</a>
+                </article>
+
+                <article class="project-card">
+                    <div class="number">05</div>
+                    <h3>Restaurant</h3>
+                    <p>Un site web de restaurant avec menu
+                    et formulaire de réservation.</p>
+                    <a href="restaurant/index.html">Voir le projet →</a>
+                </article>
+
+            </div>
+        </section>
     </main>
+
+    <footer>
+        <h3>Moemen Alaya</h3>
+        <p>TP Programmation Web · 2026-2027</p>
+        <p>Réalisé avec HTML, CSS et JavaScript.</p>
+    </footer>
 
 </body>
 </html>
