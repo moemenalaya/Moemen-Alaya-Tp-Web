@@ -1,0 +1,55 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    text-align: center;
+    padding: 30px;
+    margin: 0;
+}
+
+h1 {
+    color: #333;
+}
+
+h2 {
+    color: #444;
+}
+
+.choices {
+    margin: 25px;
+}
+
+button {
+    padding: 12px 20px;
+    margin: 8px;
+    border: none;
+    border-radius: 5px;
+    background-color: #4CAF50;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+.score {
+    background-color: white;
+    max-width: 300px;
+    margin: 20px auto;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+#result {
+    margin: 25px;
+    color: #333;
+}
+
+#reset {
+    background-color: #555;
+}
+
+#reset:hover {
+    background-color: #333;
+}
